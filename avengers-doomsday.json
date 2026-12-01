@@ -1,5 +1,5 @@
 {
-  "_comment": "A MOVIE (\"type\": \"movie\"): one 'episode', the release, marked as an event. 'Hide content' (or adding it) covers every post about it until the user chooses 'Show content': trailers, set photos, costume and premiere-outfit leaks, theories, early reactions, whatever their date. The release date is shown in the popup (versions before 0.1.4 treat it as an event with Protect/Watched): the earliest worldwide opening (UK Wed Dec 16; India from 1:30 PM ET Dec 16; US previews Thu Dec 17, wide Fri Dec 18). Actors' names are weak (they appear in posts about their other work; Anthony Mackie is also in 12 12 12). everyday: words that need backup (a context word like trailer, leak, Marvel or MCU, or a second name). 'Doomsday' alone is everyday so it doesn't grab NXT's 'Worlds Collide: Doomsday' (Dec 15) posts. accounts: @Avengers and @MarvelStudios (mostly Doomsday promotion now; not verified by search). #AvengersDoomsday is the likely hashtag (not confirmed official). Rumoured, not added: Tom Holland/Spider-Man.",
+  "_comment": "A MOVIE (\"type\": \"movie\"): one 'episode', the release, marked as an event. 'Hide content' (or adding it) covers every post about it until the user chooses 'Show content': trailers, set photos, costume and premiere-outfit leaks, theories, early reactions, whatever their date. The release date is shown in the popup (versions before 0.1.4 treat it as an event with Protect/Watched): the earliest worldwide opening (UK Wed Dec 16; India from 1:30 PM ET Dec 16; US previews Thu Dec 17, wide Fri Dec 18). Actors' names are weak (they appear in posts about their other work; Anthony Mackie is also in 12 12 12). everyday: words that need backup (a context word like trailer, leak, Marvel or MCU, or a second name). 'Doomsday' alone is everyday so it doesn't grab NXT's 'Worlds Collide: Doomsday' (Dec 15) posts. accounts: @Avengers and @MarvelStudios (mostly Doomsday promotion now; not verified by search). #AvengersDoomsday is the likely hashtag (not confirmed official). Rumoured, not added: Tom Holland/Spider-Man. Hailee Steinfeld (Kate Bishop) added Dec 1 2026 after Marvel Studios confirmed her (Instagram, Nov 22); Kate Bishop is weak (also Hawkeye, and a real-person name).",
   "id": "avengers-doomsday",
   "name": "Avengers: Doomsday",
   "type": "movie",
@@ -117,7 +117,9 @@
     "Tenoch Huerta Mejía",
     "India Rose Hemsworth",
     "Sandra Hüller",
-    "Wesley Holloway"
+    "Wesley Holloway",
+    "Hailee Steinfeld",
+    "Kate Bishop"
   ],
   "accounts": [
     "Avengers",
@@ -190,7 +192,9 @@
     "Tenoch Huerta Mejía",
     "India Rose Hemsworth",
     "Sandra Hüller",
-    "Wesley Holloway"
+    "Wesley Holloway",
+    "Hailee Steinfeld",
+    "Kate Bishop"
   ],
   "everyday": [
     "Robert Downey Jr.",
@@ -259,7 +263,8 @@
     "Tenoch Huerta Mejía",
     "India Rose Hemsworth",
     "Sandra Hüller",
-    "Wesley Holloway"
+    "Wesley Holloway",
+    "Hailee Steinfeld"
   ],
   "context": [
     "trailer",
