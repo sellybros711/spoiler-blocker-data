@@ -301,7 +301,9 @@
     "Triple B",
     "Jordan Cruz",
     "AZM",
-    "Dangerous New Level"
+    "Dangerous New Level",
+    "Sting",
+    "Mixed Mayhem"
   ],
   "everyday": [
     "Dynamite",
@@ -369,7 +371,8 @@
     "Gold League",
     "Blue League",
     "Triple B",
-    "Jordan Cruz"
+    "Jordan Cruz",
+    "Sting"
   ],
   "context": [
     "wrestling",
@@ -479,7 +482,9 @@
         "Atlas Armstrong",
         "Talon Graves",
         "Danni Bee",
-        "Charity King"
+        "Charity King",
+        "Johnnie Robbie",
+        "Sting"
       ],
       "terms": [
         "The New Level",
@@ -509,7 +514,9 @@
         "Triple B",
         "One True Championship",
         "RPG Vice",
-        "Dangerous New Level"
+        "Dangerous New Level",
+        "Mixed Mayhem",
+        "CMLL World Women's Championship"
       ]
     },
     {
@@ -530,7 +537,7 @@
     { "id": "collision-2026-12-02", "title": "Collision, Dec 2 (Wednesday, after Dynamite)", "airDate": "2026-12-02", "seasonId": "2026", "track": "collision" },
     { "id": "collision-2026-12-05", "title": "Collision, Dec 5", "airDate": "2026-12-05", "seasonId": "2026", "track": "collision" },
     { "id": "dynamite-2026-12-09", "title": "Dynamite: Winter Is Coming", "airDate": "2026-12-09", "seasonId": "2026", "track": "dynamite" },
-    { "id": "collision-2026-12-12", "title": "Collision: Winter Is Coming", "airDate": "2026-12-12", "seasonId": "2026", "track": "collision" },
+    { "id": "collision-2026-12-12", "title": "Collision: Winter Is Coming", "airDate": "2026-12-12", "seasonId": "2026", "track": "collision", "tapedDate": "2026-12-09", "tapedTime": "22:00" },
     { "id": "dynamite-2026-12-16", "title": "Dynamite, Dec 16", "airDate": "2026-12-16", "seasonId": "2026", "track": "dynamite" },
     { "id": "collision-2026-12-16", "title": "Collision, Dec 16 (Wednesday, after Dynamite)", "airDate": "2026-12-16", "seasonId": "2026", "track": "collision" },
     { "id": "aew-worlds-end-2026", "title": "Worlds End 2026", "airDate": "2026-12-19", "seasonId": "2026", "track": "events", "kind": "event" },
