@@ -303,7 +303,11 @@
     "AZM",
     "Dangerous New Level",
     "Sting",
-    "Mixed Mayhem"
+    "Mixed Mayhem",
+    "Lethal Twist",
+    "Candela",
+    "Black Tiger",
+    "Rugido"
   ],
   "everyday": [
     "Dynamite",
@@ -372,7 +376,8 @@
     "Blue League",
     "Triple B",
     "Jordan Cruz",
-    "Sting"
+    "Sting",
+    "Candela"
   ],
   "context": [
     "wrestling",
@@ -484,7 +489,10 @@
         "Danni Bee",
         "Charity King",
         "Johnnie Robbie",
-        "Sting"
+        "Sting",
+        "Candela",
+        "Black Tiger",
+        "Rugido"
       ],
       "terms": [
         "The New Level",
@@ -516,7 +524,8 @@
         "RPG Vice",
         "Dangerous New Level",
         "Mixed Mayhem",
-        "CMLL World Women's Championship"
+        "CMLL World Women's Championship",
+        "Lethal Twist"
       ]
     },
     {
