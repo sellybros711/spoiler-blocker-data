@@ -1,5 +1,5 @@
 {
-  "_comment": "AEW (added Nov 15 2026). tracks: Dynamite (Wednesdays 8 PM ET, TBS/HBO Max), Collision (Saturdays 8 PM ET, TNT/HBO Max) and big events (pay-per-views); each has its own last-watched. accounts: official X handles without the @ (only AEW is confirmed). weak: everyday words and phrases (Dynamite, Collision, Full Gear, The Cut, The Elite, Swerve, PAC...); they only count with a context word, a second keyword, or on an air night. seasons: one per calendar year; that year's debuts, new names and factions go in its people and terms. Shows outside the US evening get \"airTime\" (US Eastern). Dates from AEW's events page, Fightful and Wrestling Inc. December schedule from the TBS/TNT listings (Fightful, POST Wrestling, F4W, Nov 23 2026): three-hour Wednesday blocks on Dec 2 and Dec 16 (Dynamite 8 PM ET, then Collision 10 PM ET), a normal Saturday Collision on Dec 5 and Dec 12, no Collision on Dec 19 (Worlds End, 7 PM ET), Collision: Holiday Bash on Sat Dec 26, no Dynamite on Dec 30. TO DO: January 2027 weekly shows added Nov 16 (F4W: Collision live from Arlington Jan 9/16/23; Jan 30 Collision not announced; the Feb 3 Sugar Land taping's Collision air date unknown, probably Sat Feb 6); New Year's Smash (Fri Jan 1) and the UK shows (Dynasty, London Dynamite) use early airTimes until US start times are known; Revolution 2027 added Dec 8 (AEW announced Sat Apr 10, SoFi Stadium, on Dec 2; AEW's events page gives 4 PM PT, 7 PM ET, so no airTime is needed); Collision Dec 26 is taped after Dynamite on Dec 23 in Chicago (the 22:00 tapedTime is an estimate). Worlds End (Dec 19, Minneapolis): the TV listings give 7 PM ET (AEW's 6:00 PM CT), so no airTime is needed. Then run npm test. Never delete or rename an episode id (users have ticked it); to remove one on purpose, also add its id to a \"removedEpisodes\" list, or the extension refuses the file. everyday: weak keywords so ordinary they need backup even on a show night (a wrestling word, a second name, or an author who has been posting about the show); distinctive names like Cody or Rhea stay out of it so they still count alone on show nights.",
+  "_comment": "AEW (added Nov 15 2026). tracks: Dynamite (Wednesdays 8 PM ET, TBS/HBO Max), Collision (Saturdays 8 PM ET, TNT/HBO Max) and big events (pay-per-views); each has its own last-watched. accounts: official X handles without the @ (only AEW is confirmed). weak: everyday words and phrases (Dynamite, Collision, Full Gear, The Cut, The Elite, Swerve, PAC...); they only count with a context word, a second keyword, or on an air night. seasons: one per calendar year; that year's debuts, new names and factions go in its people and terms. Shows outside the US evening get \"airTime\" (US Eastern). Dates from AEW's events page, Fightful and Wrestling Inc. December schedule from the TBS/TNT listings (Fightful, POST Wrestling, F4W, Nov 23 2026): three-hour Wednesday blocks on Dec 2 and Dec 16 (Dynamite 8 PM ET, then Collision 10 PM ET), a normal Saturday Collision on Dec 5 and Dec 12, no Collision on Dec 19 (Worlds End, 7 PM ET), Collision: Holiday Bash on Sat Dec 26, no Dynamite on Dec 30. TO DO: January 2027 weekly shows added Nov 16 (F4W: Collision live from Arlington Jan 9/16/23; Jan 30 Collision not announced; the Feb 3 Sugar Land taping's Collision air date unknown, probably Sat Feb 6); New Year's Smash (Fri Jan 1) and the UK shows (Dynasty, London Dynamite) use early airTimes until US start times are known; Revolution 2027 added Dec 8 (AEW announced Sat Apr 10, SoFi Stadium, on Dec 2; AEW's events page gives 4 PM PT, 7 PM ET, so no airTime is needed); Collision Dec 26 is taped after Dynamite on Dec 23 in Chicago (the 22:00 tapedTime is an estimate). Feb 17 to Mar 10 added Dec 22 (AEW tour announcement via F4W, Dec 14); still to add: the Collision taped in Independence on Feb 24 (air date unknown), Detroit (Tue Mar 16 Dynamite, Wed Mar 17 Collision: confirm they air those nights), Mar 24 Long Island, Mar 27 Asheville, Mar 31 Fairfax, Apr 7 El Paso. Worlds End (Dec 19, Minneapolis): the TV listings give 7 PM ET (AEW's 6:00 PM CT), so no airTime is needed. Then run npm test. Never delete or rename an episode id (users have ticked it); to remove one on purpose, also add its id to a \"removedEpisodes\" list, or the extension refuses the file. everyday: weak keywords so ordinary they need backup even on a show night (a wrestling word, a second name, or an author who has been posting about the show); distinctive names like Cody or Rhea stay out of it so they still count alone on show nights.",
   "id": "aew",
   "name": "AEW",
   "aliases": [
@@ -223,7 +223,16 @@
     "Ariya Daivari",
     "Paul Wight",
     "Bryce Remsberg",
-    "Dean Malenko"
+    "Dean Malenko",
+    "Justin Roberts",
+    "Jeff Jarrett",
+    "RJ City",
+    "Arkady Aura",
+    "Aubrey Edwards",
+    "Rick Knox",
+    "Tony Nese",
+    "Bryce Remsburg",
+    "Beth Copeland"
   ],
   "accounts": [
     "AEW"
@@ -316,7 +325,9 @@
     "Black Tiger",
     "Rugido",
     "Brian Bosworth",
-    "Komander"
+    "Komander",
+    "Justin Roberts",
+    "Aubrey Edwards"
   ],
   "everyday": [
     "Dynamite",
@@ -388,7 +399,9 @@
     "Sting",
     "Candela",
     "Brian Bosworth",
-    "Komander"
+    "Komander",
+    "Justin Roberts",
+    "Aubrey Edwards"
   ],
   "context": [
     "wrestling",
@@ -540,7 +553,13 @@
         "Mixed Mayhem",
         "CMLL World Women's Championship",
         "Lethal Twist",
-        "Casino Battle Royale"
+        "Casino Battle Royale",
+        "Dynamite Diamond Ring",
+        "Casino Battle Royal",
+        "ROH World Championship",
+        "ROH Women's World Championship",
+        "Mexican National Women's Championship",
+        "#DangerousNewLevel"
       ]
     },
     {
@@ -579,6 +598,12 @@
     { "id": "dynamite-2027-02-03", "title": "Dynamite, Feb 3 (Sugar Land)", "airDate": "2027-02-03", "seasonId": "2027", "track": "dynamite" },
     { "id": "aew-dynasty-2027", "title": "Dynasty 2027 (Liverpool)", "airDate": "2027-02-07", "seasonId": "2027", "track": "events", "kind": "event", "airTime": "13:30" },
     { "id": "dynamite-2027-02-10", "title": "Dynamite, London", "airDate": "2027-02-10", "seasonId": "2027", "track": "dynamite", "airTime": "13:30" },
+    { "id": "dynamite-2027-02-17", "title": "Dynamite, Feb 17 (Milwaukee)", "airDate": "2027-02-17", "seasonId": "2027", "track": "dynamite" },
+    { "id": "collision-2027-02-20", "title": "Collision, Feb 20 (Sioux Falls)", "airDate": "2027-02-20", "seasonId": "2027", "track": "collision" },
+    { "id": "dynamite-2027-02-24", "title": "Dynamite, Feb 24 (Independence)", "airDate": "2027-02-24", "seasonId": "2027", "track": "dynamite" },
+    { "id": "dynamite-2027-03-03", "title": "Dynamite, Mar 3 (Worcester)", "airDate": "2027-03-03", "seasonId": "2027", "track": "dynamite" },
+    { "id": "collision-2027-03-06", "title": "Collision, Mar 6 (Norfolk)", "airDate": "2027-03-06", "seasonId": "2027", "track": "collision" },
+    { "id": "dynamite-2027-03-10", "title": "Dynamite, Mar 10 (Charlotte)", "airDate": "2027-03-10", "seasonId": "2027", "track": "dynamite" },
     { "id": "aew-revolution-2027", "title": "Revolution 2027 (SoFi Stadium, Inglewood)", "airDate": "2027-04-10", "seasonId": "2027", "track": "events", "kind": "event" }
   ]
 }
